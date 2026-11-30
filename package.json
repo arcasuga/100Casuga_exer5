@@ -1,0 +1,14 @@
+{
+  "name": "exer05-express-server",
+  "version": "1.0.0",
+  "description": "CMSC 100 Exercise 05 - Web Server with Express JS",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
